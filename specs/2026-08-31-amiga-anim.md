@@ -59,6 +59,11 @@ FFmpeg both play such files; see [Measured cohort](#measured-cohort). When the
 pad bytes are zero, `interleave` and `bits` are honoured, and anything other
 than `0` and `0` is refused as below.
 
+An empty `DLTA` changes no pixels. Commodore's *Amiga Desktop Video Master*
+animation disk cycles a palette that way, pairing a zero-length `DLTA` with a
+new `CMAP` in every frame, and FFmpeg reads it the same way. A `DLTA` that is
+not empty but too short for its plane pointers is malformed.
+
 Unknown ancillary chunks are skipped with ordinary IFF bounds checking.
 Palette changes apply to the displayed frame without changing the indexed
 bitmap buffers.
