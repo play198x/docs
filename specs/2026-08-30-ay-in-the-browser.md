@@ -3,7 +3,7 @@
 **Status:** Implemented 2026-08-30 in `play198x-core` 0.4.0,
 `@play198x/web` 0.2.0 and the public player.
 
-**Binding decisions:** the umbrella's decision *Play198x is a sibling — the retro media player/viewer (audio, image, animation)* (private)
+**Binding decisions:** the 198x family's decision *Play198x is a sibling — the retro media player/viewer (audio, image, animation)* (private)
 (umbrella), and the thin-consumer rule in particular.
 
 **Continues:** [`2026-08-28-code-driven-audio.md`](2026-08-28-code-driven-audio.md),

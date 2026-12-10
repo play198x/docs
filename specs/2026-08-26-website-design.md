@@ -33,7 +33,7 @@ their browser.**
 This is not incidental — it is the reason a gallery was rejected. A gallery of
 loading screens and ILBM art would be the strongest-looking option and would
 publish other people's artwork, engaging
-the umbrella's decision *Publish third-party imagery by class, and prefer the artefact we made ourselves* (private)
+the 198x family's decision *Publish third-party imagery by class, and prefer the artefact we made ourselves* (private)
 with its per-entry acknowledgement, resolution limits and artist attribution.
 A drop target engages none of it: the file is read by WASM in the visitor's own
 browser, decoded there, and never uploaded, stored, or transmitted. It is the
