@@ -9,7 +9,7 @@ replacement ROMs do not extend callable playback. The
 assigns RSID and zero-play-address PSID to Emu198x because their continuously
 scheduled C64 hardware crosses the host-not-machine boundary.
 
-**Binding decision:** [`play198x-media-player.md`](../../../decisions/play198x-media-player.md)
+**Binding decision:** the umbrella's decision *Play198x is a sibling — the retro media player/viewer (audio, image, animation)* (private)
 (umbrella), and its thin-consumer rule in particular: Play198x consumes
 Emu198x's chip and CPU cores and never reimplements them.
 

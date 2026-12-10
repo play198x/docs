@@ -109,7 +109,7 @@ Establishes the pattern the next two tasks repeat.
 # The ZX Spectrum screen format — 6,144 bytes of bitmap in the ULA's
 # thirds/pixel-row/character-row order, followed by 768 attribute bytes.
 # Graduated from build198x's format::scr once Play198x became a second
-# consumer (../../decisions/module-and-crate-naming.md).
+# consumer (the umbrella's decision *Published crates carry their org as a prefix*, private).
 [package]
 name = "format-sinclair-zx-spectrum-scr"
 description = "ZX Spectrum SCR screen dumps — decode and encode the 6912-byte display file, including the ULA's interleaved bitmap order."
@@ -754,7 +754,7 @@ it as an edge case."
 The largest new crate. Its playback semantics are already researched and
 verified — read the reference before writing code.
 
-**Required reading:** [`198x/reference/by-topic/music-formats/protracker-playback-reference.md`](../../../reference/by-topic/music-formats/protracker-playback-reference.md).
+**Required reading:** Frank Wille's Protracker V2.3B Playroutine, version 6.3 (2023).
 It carries line-numbered citations into the replayer source and records one
 place the widely-cited community spec is **wrong**.
 
