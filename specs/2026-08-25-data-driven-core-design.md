@@ -3,7 +3,7 @@
 **Status:** Approved 2026-08-25. First sub-project of Play198x; the project's
 "not yet started" status ends here.
 
-**Binding decision:** the umbrella's decision *Play198x is a sibling — the retro media player/viewer (audio, image, animation)* (private)
+**Binding decision:** the 198x family's decision *Play198x is a sibling — the retro media player/viewer (audio, image, animation)* (private)
 (umbrella). Nothing below overrides it; where this spec is narrower, it is a
 first slice and says so.
 
@@ -133,7 +133,7 @@ Forge198x with agent-native parity).
 release**, on Format198x's model rather than Emu198x's.
 
 This is not tidiness. Siblings are told to consume it — Studio198x by
-the umbrella's decision *Studio198x is a sibling — where non-code media assets are authored* (private) clause
+the 198x family's decision *Studio198x is a sibling — where non-code media assets are authored* (private) clause
 4, and the same substrate serves a curriculum preview or a Cat198x preview
 surface. A library marked `publish = false` cannot be consumed from another org,
 which is precisely the trap recorded as `emu198x/emu198x#1214`: the chip cores
@@ -283,7 +283,7 @@ dominated the envelope.
 
 **No media in the repository, ever.** Real modules and images are referenced by
 local path and never committed, per
-the umbrella's decision *Capture published software ourselves, publish it as criticism, and keep audio out* (private)
+the 198x family's decision *Capture published software ourselves, publish it as criticism, and keep audio out* (private)
 — the screenshot travels, the tape image does not.
 
 **Arbitration when sources disagree:** the replayer source first, libxmp second,
@@ -358,7 +358,7 @@ crates therefore carry **both** directions, and neither side may drop one.
 **Authoring — Studio198x.** Creating media, as opposed to converting or
 rendering it, was found to be unowned across the family on 2026-08-26 and is now
 allocated to a new sibling
-(the umbrella's decision *Studio198x is a sibling — where non-code media assets are authored* (private)). It is
+(the 198x family's decision *Studio198x is a sibling — where non-code media assets are authored* (private)). It is
 not started, but it binds two things here: the format crates stay bidirectional,
 and `play198x-core` is published. A tracker is a module player that can also
 write — most of it is this slice's engine, which is the reason those two

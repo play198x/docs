@@ -109,7 +109,7 @@ Establishes the pattern the next two tasks repeat.
 # The ZX Spectrum screen format — 6,144 bytes of bitmap in the ULA's
 # thirds/pixel-row/character-row order, followed by 768 attribute bytes.
 # Graduated from build198x's format::scr once Play198x became a second
-# consumer (the umbrella's decision *Published crates carry their org as a prefix*, private).
+# consumer (the 198x family's decision *Published crates carry their org as a prefix*, private).
 [package]
 name = "format-sinclair-zx-spectrum-scr"
 description = "ZX Spectrum SCR screen dumps — decode and encode the 6912-byte display file, including the ULA's interleaved bitmap order."

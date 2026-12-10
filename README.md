@@ -18,6 +18,6 @@ read mapped C64 ROMs are identified and explicitly declined. See
 
 ## Not here
 
-- The decision to pursue Play198x and its boundaries — the umbrella's decision *Play198x is a sibling — the retro media player/viewer (audio, image, animation)* (private).
+- The decision to pursue Play198x and its boundaries — the 198x family's decision *Play198x is a sibling — the retro media player/viewer (audio, image, animation)* (private).
 - Whole-machine emulation and the chip cores it reuses — Emu198x.
-- Hardware facts — the umbrella's private reference library.
+- Hardware facts — the 198x family's private reference library.

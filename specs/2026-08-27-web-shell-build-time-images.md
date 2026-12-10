@@ -12,8 +12,8 @@ published. This spec adds no capability to the core and changes none of it.
 **Also binding:**
 [`2026-08-25-data-driven-core-design.md`](2026-08-25-data-driven-core-design.md)
 (amended below),
-the umbrella's decision *Play198x is a sibling — the retro media player/viewer (audio, image, animation)* (private),
-the umbrella's decision *`mediaspec198x` — the shared media capability-spec layer* (private).
+the 198x family's decision *Play198x is a sibling — the retro media player/viewer (audio, image, animation)* (private),
+the 198x family's decision *`mediaspec198x` — the shared media capability-spec layer* (private).
 
 ---
 
