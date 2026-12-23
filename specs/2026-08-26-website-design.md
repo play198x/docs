@@ -98,7 +98,7 @@ of the family's sites hold.
 
 ## The web shell
 
-**The desktop app does not run in the browser.** The desktop shell is GPUI,
+**The desktop app does not run in the browser.** The desktop apps are native,
 which has no web target and no roadmap for one. That is a deliberate cost,
 accepted in the core spec: the browser gets a **second, much smaller shell**,
 `play198x-web`, and the two are not comparable in size. The desktop app needs a
