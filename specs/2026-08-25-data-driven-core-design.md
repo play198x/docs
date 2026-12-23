@@ -3,6 +3,11 @@
 **Status:** Approved 2026-08-25. First sub-project of Play198x; the project's
 "not yet started" status ends here.
 
+**Revised 2026-12-23:** the desktop app is no longer GPUI. Each system gets its
+own native app over the same core: SwiftUI on the Mac first, then GTK4 on Linux
+and WinUI on Windows. See the
+[decision record](https://github.com/play198x/play198x/blob/main/decisions/native-apps-per-platform.md).
+
 **Binding decision:** the 198x family's decision *Play198x is a sibling — the retro media player/viewer (audio, image, animation)* (private)
 (umbrella). Nothing below overrides it; where this spec is narrower, it is a
 first slice and says so.
@@ -121,7 +126,7 @@ the arrangement `cat198x` already uses for its Tauri UI.
 | `engine` | The ProTracker mixer. |
 | `metadata` | What the interface shows about a work. |
 
-**`play198x-gui`** — a GPUI desktop application, and `play198x-web` — a
+**A native app for each desktop** (`macos/app` first), and `play198x-web` — a
 WASM shell for the site. Both are thin clients holding no logic of their own: anything a shell can do is
 an operation the core exposes, which is what makes a scriptable surface a later
 addition rather than a retrofit (binding decision, clause 7 — reachable from
@@ -171,39 +176,23 @@ though nothing in this slice exercises them:
   engine rule, restated here because four separate consumers now depend on it:
   the desktop app, the web shell, the differential harness, and the thumbnailers.
 
-### Why GPUI, and why two shells rather than one
+### Why native apps, and a separate web shell
 
-**Desktop is GPUI** — Zed's framework, Apache-2.0, on crates.io (v0.2.2),
-hybrid immediate/retained and GPU-accelerated, with native support for macOS
-(Metal), Linux/FreeBSD (Wayland/X11) and Windows (Win32/DirectWrite) — the same
-three platforms the thumbnailer work targets.
+The complaint about existing players was **interface and metadata handling**,
+not fidelity, so the desktop app has to feel at home on each system. That means
+each system's own toolkit, which is also Emu198x's approach. It costs writing
+the interface more than once, and it is why nothing but the interface may live
+in an app.
 
-It is chosen on the axis that motivated the project. The complaint about
-existing players was **interface and metadata handling**, not fidelity, and a
-rich stateful browsing surface is precisely what pure immediate-mode makes
-hardest. GPUI's retained side is built for that, and Zed is the evidence it
-carries.
+The browser player is a **second, much smaller shell**. It needs a drop target,
+an image canvas and play/pause, where the desktop app needs the whole browsing
+and metadata surface. The core is shared; only the shell differs.
 
-Tauri was rejected for the reason `cat198x/decisions/agent-native-surface-and-ui.md`
-gives: it suits data-management UIs, and explicitly does not transfer to
-real-time rendering — which animation, in a later slice, will need.
-
-**GPUI has no web or WASM support**, and no roadmap for it. That is a real cost
-and it is paid deliberately: it means the browser player is a **second, much
-smaller shell**, not the same binary. Accepted because the two shells are not
-comparable in size — the web shell needs a drop target, an image canvas and
-play/pause, where the desktop app needs the whole browsing and metadata surface.
-The core is shared; only the shell differs.
-
-**GPUI is pre-1.0 and warns of frequent breaking changes.** Accepted as a
-maintenance tax, and the reason the GUI crate stays thin: churn should land in
-one small crate, never in `play198x-core`.
-
-### The two shells
+### The shells
 
 | Crate | Target | Scope |
 |---|---|---|
-| `play198x-gui` | desktop, GPUI | the full application |
+| `macos/app`, then Linux and Windows | desktop, each system's own toolkit | the full application |
 | `play198x-web` | browser, `wasm-bindgen` | drop target, image canvas, play/pause — nothing more |
 
 `play198x-web` uses **no Rust UI framework**. The site is already Astro, so HTML
@@ -315,7 +304,7 @@ silently omitted. Errors surface inline against the entry; nothing is modal.
 **The website** (`play198x/play198x.github.io`) gets its own spec. It has a real
 dependency on this one: `play198x-core` compiles to `wasm32-unknown-unknown`, so
 the site can host a working player rather than describe it — via the small
-`play198x-web` shell, since GPUI has no web target. That is the reason
+`play198x-web` shell, since a native app has no web target. That is the reason
 `play198x-core` must stay free of any assumption that an OS audio device exists,
 and free of global state: noted here so the constraint is not weakened later by
 someone who does not know the site depends on it.
