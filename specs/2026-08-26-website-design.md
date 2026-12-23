@@ -1,6 +1,7 @@
 # Play198x website — design
 
-**Status:** Approved 2026-08-26.
+**Status:** Approved 2026-08-26. Changed 2026-12-23: the page may offer media
+made for it, and opens with a tune ready to play.
 
 **Depends on:**
 [`2026-08-25-data-driven-core-design.md`](2026-08-25-data-driven-core-design.md).
@@ -27,8 +28,8 @@ Cat198x preview surface would later embed. One core, several shells.
 
 ## The rights position, which is why this shape is chosen
 
-**The site ships no media. The visitor supplies their own, and nothing leaves
-their browser.**
+**The site ships nobody else's media. The visitor supplies their own, or tries
+something we made for the page, and nothing leaves their browser.**
 
 This is not incidental — it is the reason a gallery was rejected. A gallery of
 loading screens and ILBM art would be the strongest-looking option and would
@@ -42,9 +43,11 @@ not* — applied to a web page.
 
 Two things follow and must not be softened later:
 
-- **No demo media is bundled with the site**, however tempting a
-  "try it without a file of your own" button is. That button is a distribution
-  of somebody's module.
+- **Only media made for the site is bundled with it.** An empty player shows a
+  visitor nothing until they find a file of their own, so the page offers a few
+  to try. Each one is ours, with its source in the site's `media/` folder.
+  Somebody else's module or picture is never added, whatever its licence seems
+  to allow: that would make this a distribution of their work.
 - **No upload.** The player is client-side only. There is no endpoint, so there
   is nothing to secure and nothing to log.
 
@@ -80,18 +83,21 @@ in the `.github` repo.
 
 ## Page content
 
-One page. Above the fold, the drop target and the player. Below it:
+The home page is the player, open and ready:
 
-- **What Play198x is**, in the decision's own terms — it renders media, it does
-  not boot machines. The distinction is the reason the project exists and is the
-  first thing a reader needs.
-- **What it plays today**, honestly scoped: SCR, Koala, Art Studio, ILBM,
-  ProTracker MOD, from plain files, ZIPs and ADFs, PowerPacker included. And
-  **what it does not** — SID and AY are named as not-yet, because a media player
-  that silently lacks SID would disappoint precisely the visitor most likely to
-  arrive.
-- **Downloads** for the desktop app, generated from the release rather than
-  hand-listed.
+- **A tune is loaded when the page opens**, and nothing sounds until the visitor
+  presses Play. Pictures, an animation and a second tune sit beside it.
+- **A file can be dropped anywhere on the page**, or chosen with a button. It
+  takes over the same player.
+- **Tunes show what they are doing**: a wave, note, mute and solo for each
+  channel, and for modules the pattern, sample names and a slider.
+- **The words are few.** One line says what it opens and one that nothing is
+  uploaded.
+- **The Mac app is shown in real screenshots** of our own files. A download
+  button waits for a signed release.
+
+A second page lists each format, with what works and what doesn't. A player that
+silently refused a file would disappoint the visitor most likely to arrive.
 
 Content is read from the flagship repo, never invented — the same rule the rest
 of the family's sites hold.
@@ -146,5 +152,5 @@ module for the same reason the core's tests do — no media in the repository.
 ## Out of scope
 
 Cataloguing or browsing a collection (Cat198x, by the binding decision).
-Server-side anything. Bundled demo media. Documentation beyond the landing page
+Server-side anything. Anybody else's media. Documentation beyond the landing page
 — that belongs in `play198x/docs`.
