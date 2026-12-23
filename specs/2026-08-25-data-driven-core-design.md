@@ -147,7 +147,7 @@ unsatisfiable since it was written. That failure is visible in advance here, so
 it is closed rather than repeated.
 
 The GUI and web shells are **not** published, because their public surfaces have
-no Rust caller: `play198x-gui` is a binary, and `play198x-web` exposes
+no Rust caller: the desktop apps are applications, and `play198x-web` exposes
 `#[wasm_bindgen]` functions returning JavaScript values. Anything native that
 wants decoding uses `play198x-core`.
 
