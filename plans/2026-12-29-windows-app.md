@@ -2,7 +2,7 @@
 
 **Issue:** [play198x#140](https://github.com/play198x/play198x/issues/140)
 
-**Status:** Proposed. Step 1 decides whether the rest goes ahead as written.
+**Status:** Approved on 29 December 2026. Step 1 decides whether the rest goes ahead as written.
 
 **Follows:** [Each desktop gets its own native app](https://github.com/play198x/play198x/blob/main/decisions/native-apps-per-platform.md),
 which chose WinUI for Windows, one file to a window, and read-only.
